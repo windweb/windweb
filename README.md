@@ -1,13 +1,12 @@
-[![medium](https://aleen42.github.io/badges/src/medium.svg)](https://medium.com/@windweb)
 [![instagram](https://badges.aleen42.com/src/instagram.svg)](https://www.instagram.com/best_sail)
 [![Github Pages](https://raw.githubusercontent.com/windweb/windweb/master/github.svg)](https://windweb.github.io/)
 [![Twitter](https://raw.githubusercontent.com/windweb/windweb/master/twitter.svg)](https://twitter.com/aidarovkv)
 
-👋 Hi, I'm **Kirill Aidarov** — **Senior QA Automation Engineer** at [MedIndex](https://medindex.ru/en/), the IT division of the Helix laboratory network.
+👋 Hi, I'm **Kirill Aidarov** — **Senior QA Automation Engineer** at **MedIndex / medlinx (Helix.ru)**, the IT division of the Helix laboratory network.
 
 I build test automation that teams actually trust — fast, stable and visible in CI.
 
-- **Current:** Senior QA Automation Engineer at MedIndex — LIMS and medical information systems for the Helix lab network.
+- **Current:** Senior QA Automation Engineer at MedIndex / medlinx (Helix.ru) — LIMS and medical information systems for the Helix lab network.
 - **Focus:** UI and API automation in Python (pytest, Playwright, Allure), modular test frameworks, CI/CD in GitLab, load testing with Locust.
 - **Also:** test strategy, flaky-test hunting, incident analysis via logs and metrics (Grafana, Kibana).
 - **Before:** SberTech (GitVerse), iOLAP — 3 years, international client projects.
@@ -32,4 +31,4 @@ I build test automation that teams actually trust — fast, stable and visible i
 
 ### Contacts
 
-[LinkedIn](https://www.linkedin.com/in/aidarovkirill/) · [Telegram](https://t.me/aqakva) · [aidarov.ru](https://aidarov.ru) · [Medium](https://medium.com/@windweb) · [GitHub Pages](https://windweb.github.io/) · [Discord](https://discord.windweb.ru/)
+[LinkedIn](https://www.linkedin.com/in/aidarovkirill/) · [Telegram](https://t.me/aqakva) · [aidarov.ru](https://aidarov.ru) · [GitHub Pages](https://windweb.github.io/) · [Discord](https://discord.windweb.ru/)
